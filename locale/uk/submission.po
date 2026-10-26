@@ -88,16 +88,16 @@ msgid "submission.sectionOptions"
 msgstr "Параметри розділу"
 
 msgid "catalog.browseTitles"
-msgstr "{$numTitles} Предмети"
+msgstr "{$numTitles} публікацій"
 
 msgid "catalog.category.heading"
-msgstr "Усі предмети"
+msgstr "Усі публікації"
 
 msgid "galley.editPublishedDisabled"
-msgstr "Галери цієї версії не можна редагувати, оскільки вона вже була опублікована."
+msgstr "Гранки цієї версії не можна редагувати, оскільки вона вже була опублікована."
 
 msgid "galley.publicationNotFound"
-msgstr "Не вдалося знайти версію для цієї галери."
+msgstr "Не вдалося знайти версію для цієї гранки."
 
 msgid "publication.invalidSection"
 msgstr "Розділ для цієї версії не знайдено."
