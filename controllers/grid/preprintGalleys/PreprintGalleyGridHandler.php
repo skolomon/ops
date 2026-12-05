@@ -219,6 +219,7 @@ class PreprintGalleyGridHandler extends GridHandler
         return [
             'submissionId' => $this->getSubmission()->getId(),
             'publicationId' => $this->getPublication()->getId(),
+            'fromSubmissionWizard' => $this->_request->getUserVar('fromSubmissionWizard') === '1' ? 1 : null,
         ];
     }
 
